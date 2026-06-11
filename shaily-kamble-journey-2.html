@@ -1,0 +1,1048 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shaily Kamble — My Journey ✨</title>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet">
+<style>
+:root {
+  --sky:#E8F4FD; --blush:#FFE8E8; --mint:#E8F8F5; --gold:#F4C842;
+  --coral:#FF6B6B; --teal:#2EC4B6; --navy:#1A2744; --purple:#7B5EA7;
+  --green:#52C574; --orange:#FF8C42; --white:#FFFFFF;
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{font-family:'Nunito',sans-serif;background:#fff;color:var(--navy);overflow-x:hidden;}
+
+/* NAV */
+.nav-bar{position:fixed;top:0;left:0;width:100%;background:rgba(26,39,68,0.96);backdrop-filter:blur(12px);z-index:200;padding:10px 28px;display:flex;align-items:center;justify-content:space-between;}
+.nav-name{color:white;font-weight:900;font-size:1.05rem;font-family:'Playfair Display',serif;}
+.nav-links{display:flex;gap:18px;list-style:none;}
+.nav-links a{color:rgba(255,255,255,0.65);text-decoration:none;font-size:0.78rem;font-weight:700;letter-spacing:.5px;transition:color .2s;}
+.nav-links a:hover{color:white;}
+@media(max-width:600px){.nav-links{display:none;}}
+
+/* HERO */
+.hero{background:linear-gradient(135deg,#667eea 0%,#764ba2 40%,#f093fb 100%);min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;position:relative;overflow:hidden;padding:80px 20px 60px;}
+.hero-stars{position:absolute;top:0;left:0;width:100%;height:100%;pointer-events:none;}
+.star{position:absolute;background:white;border-radius:50%;animation:twinkle 2s infinite alternate;}
+@keyframes twinkle{0%{opacity:.2;transform:scale(1);}100%{opacity:1;transform:scale(1.4);}}
+.hero-content{text-align:center;z-index:2;color:white;}
+.hero-title{font-family:'Playfair Display',serif;font-size:clamp(2.6rem,6vw,5rem);font-weight:900;line-height:1.1;margin-bottom:10px;text-shadow:0 4px 24px rgba(0,0,0,.35);}
+.hero-subtitle{font-size:1.2rem;font-weight:700;opacity:.92;margin-bottom:6px;}
+.hero-tagline{font-size:.95rem;opacity:.72;margin-bottom:28px;font-style:italic;}
+.hero-pills{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-bottom:36px;}
+.pill{background:rgba(255,255,255,.18);border:1.5px solid rgba(255,255,255,.38);color:white;padding:6px 18px;border-radius:30px;font-size:.82rem;font-weight:800;backdrop-filter:blur(4px);}
+.scroll-hint{position:absolute;bottom:28px;color:white;font-size:.82rem;opacity:.65;display:flex;flex-direction:column;align-items:center;gap:5px;animation:bounce 2s infinite;}
+@keyframes bounce{0%,100%{transform:translateY(0);}50%{transform:translateY(8px);}}
+
+/* CHAPTERS */
+.chapter{padding:80px 20px;position:relative;overflow:hidden;}
+.chapter-inner{max-width:1020px;margin:0 auto;}
+.chapter-label{font-size:.72rem;font-weight:800;letter-spacing:3px;text-transform:uppercase;opacity:.45;margin-bottom:6px;}
+.chapter-title{font-family:'Playfair Display',serif;font-size:clamp(1.8rem,4vw,2.8rem);font-weight:900;margin-bottom:14px;line-height:1.2;}
+.chapter-desc{font-size:1rem;line-height:1.85;max-width:580px;opacity:.85;margin-bottom:28px;}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center;}
+@media(max-width:720px){.two-col{grid-template-columns:1fr;}}
+.section-divider{width:56px;height:5px;border-radius:5px;margin-bottom:20px;}
+
+/* SKILLS */
+.skill-grid{display:flex;flex-wrap:wrap;gap:9px;margin-top:18px;}
+.skill-tag{padding:7px 15px;border-radius:20px;font-size:.78rem;font-weight:800;color:white;letter-spacing:.4px;}
+
+/* INFO BOX */
+.info-box{margin-top:22px;padding:16px 20px;background:white;border-radius:16px;box-shadow:0 4px 20px rgba(0,0,0,.07);}
+.info-box .title{font-weight:800;margin-bottom:4px;font-size:.95rem;}
+.info-box .sub{font-size:.84rem;opacity:.65;}
+
+/* CHECKLIST */
+.checklist{font-size:.88rem;line-height:2;opacity:.78;}
+
+/* PROJECT CARDS */
+.project-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin-top:28px;}
+.project-card{background:white;border-radius:20px;padding:22px;box-shadow:0 8px 28px rgba(0,0,0,.09);border-top:5px solid var(--teal);transition:transform .3s,box-shadow .3s;cursor:default;}
+.project-card:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(0,0,0,.14);}
+.project-card:nth-child(2){border-top-color:var(--coral);}
+.project-card:nth-child(3){border-top-color:var(--purple);}
+.project-card:nth-child(4){border-top-color:var(--gold);}
+.project-icon{font-size:2rem;margin-bottom:8px;}
+.project-name{font-weight:800;font-size:.95rem;margin-bottom:5px;}
+.project-desc{font-size:.82rem;opacity:.7;line-height:1.55;}
+.stat-badge{display:inline-block;background:#F0FFF8;color:#1A7A5E;font-size:.72rem;font-weight:800;padding:3px 10px;border-radius:12px;margin-top:8px;margin-right:4px;}
+
+/* GOALS */
+.goals-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px;margin-top:28px;}
+.goal-card{background:white;border-radius:22px;padding:26px;box-shadow:0 8px 28px rgba(0,0,0,.07);text-align:center;transition:transform .3s;}
+.goal-card:hover{transform:translateY(-4px);}
+.goal-icon{font-size:2.4rem;margin-bottom:10px;display:block;}
+.goal-title{font-weight:800;font-size:.95rem;margin-bottom:7px;}
+.goal-text{font-size:.82rem;opacity:.68;line-height:1.65;}
+
+/* BG themes */
+.bg-nashik{background:linear-gradient(160deg,#FFF9F0 0%,#FFE8CC 100%);}
+.bg-pune{background:linear-gradient(160deg,#F0FFF8 0%,#C8F5E8 100%);}
+.bg-flight{background:linear-gradient(160deg,#EEF2FF 0%,#DBEAFE 100%);}
+.bg-usa{background:linear-gradient(160deg,#F0F8FF 0%,#D6EAFF 100%);}
+.bg-now{background:linear-gradient(160deg,#FFF0F8 0%,#FFD6EE 100%);}
+.bg-future{background:linear-gradient(160deg,#F8FFF0 0%,#D6F5C8 100%);}
+
+/* CONNECTOR strips */
+.connector-strip{padding:50px 20px;text-align:center;overflow:hidden;position:relative;}
+.connector-label{font-size:.82rem;font-weight:700;opacity:.45;letter-spacing:2px;margin-bottom:10px;}
+.connector-heading{font-family:'Playfair Display',serif;font-size:1.75rem;font-weight:900;margin-bottom:26px;color:var(--navy);}
+
+/* FOOTER */
+.footer{background:var(--navy);color:white;text-align:center;padding:60px 20px;}
+.footer-name{font-family:'Playfair Display',serif;font-size:2.4rem;font-weight:900;margin-bottom:10px;}
+.footer-sub{opacity:.55;margin-bottom:28px;font-size:.95rem;}
+.contact-links{display:flex;flex-wrap:wrap;gap:13px;justify-content:center;}
+.contact-link{background:rgba(255,255,255,.12);border:1.5px solid rgba(255,255,255,.2);color:white;padding:10px 22px;border-radius:30px;text-decoration:none;font-weight:700;font-size:.88rem;transition:background .2s;}
+.contact-link:hover{background:rgba(255,255,255,.22);}
+
+/* SCENE wrappers */
+.scene-wrapper{width:100%;max-width:420px;margin:0 auto;filter:drop-shadow(0 12px 30px rgba(0,0,0,.14));}
+
+/* ANIMATIONS */
+@keyframes float{0%,100%{transform:translateY(0) rotate(-1.5deg);}50%{transform:translateY(-9px) rotate(1.5deg);}}
+.float-anim{animation:float 3.2s ease-in-out infinite;}
+@keyframes drive{0%,100%{transform:translateX(0);}50%{transform:translateX(9px);}}
+.vespa-anim{animation:drive 1.8s ease-in-out infinite;}
+@keyframes fly{0%,100%{transform:translateX(-18px) translateY(0);}50%{transform:translateX(0) translateY(-13px);}}
+.plane-anim{animation:fly 3s ease-in-out infinite;}
+@keyframes wiggle{0%,100%{transform:rotate(-8deg);}50%{transform:rotate(8deg);}}
+.wave-anim{animation:wiggle 0.7s ease-in-out infinite;transform-origin:bottom center;}
+
+.fade-in{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s ease;}
+.fade-in.visible{opacity:1;transform:translateY(0);}
+
+/* Cute deco floats */
+.float-deco{position:absolute;opacity:.07;font-size:7rem;pointer-events:none;user-select:none;}
+
+/* cute highlight box */
+.cute-box{border-radius:18px;padding:18px 22px;margin-top:16px;}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="nav-bar">
+  <div class="nav-name">Shaily Kamble ✨</div>
+  <ul class="nav-links">
+    <li><a href="#nashik">🎓 Nashik</a></li>
+    <li><a href="#pune">💼 Infosys</a></li>
+    <li><a href="#usa">❄️ Cleveland</a></li>
+    <li><a href="#internship">🏛️ City Heights</a></li>
+    <li><a href="#future">🌟 Goals</a></li>
+  </ul>
+</nav>
+
+<!-- ===== HERO ===== -->
+<section class="hero">
+  <div class="hero-stars" id="stars"></div>
+
+  <!-- Hero cartoon Shaily in formals -->
+  <div style="margin-bottom:28px;margin-top:60px;">
+    <svg viewBox="0 0 220 270" width="175" class="float-anim" xmlns="http://www.w3.org/2000/svg">
+      <!-- Shadow -->
+      <ellipse cx="110" cy="262" rx="52" ry="10" fill="rgba(0,0,0,.18)"/>
+      <!-- Blazer body -->
+      <path d="M72 158 Q68 205 65 252 L155 252 Q152 205 148 158 Z" fill="#1A2744"/>
+      <!-- White shirt underneath -->
+      <rect x="96" y="158" width="28" height="50" fill="white"/>
+      <!-- Blazer lapels -->
+      <path d="M96 158 L110 178 L124 158 Q118 165 110 168 Q102 165 96 158Z" fill="#1A2744"/>
+      <!-- Button -->
+      <circle cx="110" cy="188" r="3" fill="#667eea"/>
+      <circle cx="110" cy="200" r="3" fill="#667eea"/>
+      <!-- Arms -->
+      <path d="M72 162 Q48 178 44 212 L60 217 Q64 188 76 175Z" fill="#1A2744"/>
+      <path d="M148 162 Q172 178 176 212 L160 217 Q156 188 144 175Z" fill="#1A2744"/>
+      <!-- Waving hand -->
+      <circle cx="45" cy="215" r="11" fill="#F4A460"/>
+      <line x1="38" y1="207" x2="33" y2="198" stroke="#F4A460" stroke-width="4.5" stroke-linecap="round" class="wave-anim"/>
+      <line x1="42" y1="205" x2="39" y2="195" stroke="#F4A460" stroke-width="4.5" stroke-linecap="round"/>
+      <line x1="47" y1="204" x2="46" y2="194" stroke="#F4A460" stroke-width="4.5" stroke-linecap="round"/>
+      <line x1="52" y1="205" x2="53" y2="196" stroke="#F4A460" stroke-width="4.5" stroke-linecap="round"/>
+      <!-- Neck -->
+      <rect x="101" y="138" width="18" height="22" rx="5" fill="#F4A460"/>
+      <!-- Head -->
+      <ellipse cx="110" cy="118" rx="36" ry="38" fill="#F4A460"/>
+      <!-- Hair -->
+      <ellipse cx="110" cy="86" rx="36" ry="18" fill="#2C1B0E"/>
+      <path d="M74 100 Q70 126 74 152 L81 148 Q77 126 78 104Z" fill="#2C1B0E"/>
+      <path d="M146 100 Q150 126 146 152 L139 148 Q143 126 142 104Z" fill="#2C1B0E"/>
+      <path d="M74 96 Q92 68 128 70 Q146 73 146 96" fill="#2C1B0E"/>
+      <!-- Bun -->
+      <circle cx="133" cy="80" r="13" fill="#2C1B0E"/>
+      <!-- Cute hair clip -->
+      <rect x="128" y="74" width="10" height="6" rx="3" fill="#FF6B6B"/>
+      <!-- Eyes with lashes -->
+      <ellipse cx="98" cy="116" rx="7" ry="8" fill="white"/>
+      <ellipse cx="122" cy="116" rx="7" ry="8" fill="white"/>
+      <circle cx="100" cy="117" r="4" fill="#2C1B0E"/>
+      <circle cx="124" cy="117" r="4" fill="#2C1B0E"/>
+      <circle cx="101" cy="115" r="1.5" fill="white"/>
+      <circle cx="125" cy="115" r="1.5" fill="white"/>
+      <!-- Lashes -->
+      <line x1="92" y1="110" x2="90" y2="106" stroke="#2C1B0E" stroke-width="1.5" stroke-linecap="round"/>
+      <line x1="96" y1="108" x2="95" y2="104" stroke="#2C1B0E" stroke-width="1.5" stroke-linecap="round"/>
+      <line x1="100" y1="108" x2="100" y2="103" stroke="#2C1B0E" stroke-width="1.5" stroke-linecap="round"/>
+      <line x1="116" y1="108" x2="116" y2="103" stroke="#2C1B0E" stroke-width="1.5" stroke-linecap="round"/>
+      <line x1="120" y1="108" x2="121" y2="104" stroke="#2C1B0E" stroke-width="1.5" stroke-linecap="round"/>
+      <line x1="128" y1="110" x2="130" y2="106" stroke="#2C1B0E" stroke-width="1.5" stroke-linecap="round"/>
+      <!-- Blush cheeks -->
+      <ellipse cx="88" cy="126" rx="8" ry="5" fill="#FFB3B3" opacity=".55"/>
+      <ellipse cx="132" cy="126" rx="8" ry="5" fill="#FFB3B3" opacity=".55"/>
+      <!-- Smile -->
+      <path d="M99 132 Q110 142 121 132" stroke="#C0392B" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+      <!-- Laptop bag -->
+      <rect x="152" y="188" width="28" height="38" rx="6" fill="#667eea"/>
+      <rect x="157" y="192" width="18" height="12" rx="3" fill="#4A4AE0"/>
+      <rect x="162" y="184" width="8" height="6" rx="2" fill="#667eea"/>
+      <!-- Stars around -->
+      <text x="22" y="55" font-size="14">⭐</text>
+      <text x="180" y="48" font-size="13">💫</text>
+      <text x="10" y="110" font-size="11">✨</text>
+      <text x="185" y="120" font-size="12">🌸</text>
+    </svg>
+  </div>
+
+  <div class="hero-content">
+    <div class="hero-title">Shaily Kamble</div>
+    <div class="hero-subtitle">Business Analyst · Project Coordinator · Data & Systems Analyst</div>
+    <div class="hero-tagline">From Nashik 🇮🇳 to Pune to Cleveland, Ohio 🇺🇸 — a journey of code, grit & growth 🌏</div>
+    <div class="hero-pills">
+      <span class="pill">📧 shailykamble@gmail.com</span>
+      <span class="pill">📍 Cleveland, OH</span>
+      <span class="pill">💼 4+ Years @ Infosys</span>
+      <span class="pill">🎓 MS Information Systems — CSU</span>
+      <span class="pill">🔭 Open to Full-Time Opportunities</span>
+    </div>
+  </div>
+
+  <div class="scroll-hint">
+    <span>Scroll to explore my story ✨</span>
+    <span>↓</span>
+  </div>
+</section>
+
+
+<!-- ===== CHAPTER 1: NASHIK ===== -->
+<section class="chapter bg-nashik" id="nashik">
+  <div class="float-deco" style="right:-20px;top:-10px;">📚</div>
+  <div class="chapter-inner">
+    <div class="two-col fade-in">
+
+      <!-- Scene: Graduation at Sandip Institute -->
+      <div class="scene-wrapper">
+        <svg viewBox="0 0 400 320" xmlns="http://www.w3.org/2000/svg" width="100%">
+          <rect width="400" height="320" fill="#FFF3E0" rx="20"/>
+          <!-- College building -->
+          <rect x="55" y="105" width="290" height="180" fill="#E8D5B7" rx="4"/>
+          <rect x="55" y="95" width="290" height="18" fill="#D4A96A"/>
+          <rect x="90" y="95" width="12" height="190" fill="#C8976E"/>
+          <rect x="130" y="95" width="12" height="190" fill="#C8976E"/>
+          <rect x="258" y="95" width="12" height="190" fill="#C8976E"/>
+          <rect x="298" y="95" width="12" height="190" fill="#C8976E"/>
+          <!-- Windows -->
+          <rect x="75" y="128" width="32" height="36" fill="#87CEEB" rx="3"/>
+          <rect x="148" y="128" width="32" height="36" fill="#87CEEB" rx="3"/>
+          <rect x="220" y="128" width="32" height="36" fill="#87CEEB" rx="3"/>
+          <rect x="293" y="128" width="32" height="36" fill="#87CEEB" rx="3"/>
+          <!-- Door -->
+          <rect x="170" y="210" width="60" height="75" rx="4" fill="#8B5E3C"/>
+          <circle cx="223" cy="247" r="4" fill="#FFD700"/>
+          <!-- Name board -->
+          <rect x="100" y="60" width="200" height="30" rx="5" fill="#B8860B"/>
+          <text x="200" y="80" text-anchor="middle" font-size="8.5" font-weight="900" fill="white" font-family="Nunito">SANDIP INSTITUTE OF TECH</text>
+          <!-- Marigold garland -->
+          <path d="M55 95 Q200 72 345 95" stroke="#FF9800" stroke-width="4" fill="none" stroke-dasharray="7,4"/>
+          <!-- Shaily graduating -->
+          <path d="M175 238 Q172 270 170 293 L222 293 Q220 270 225 238Z" fill="#4A1080"/>
+          <path d="M181 238 L200 256 L219 238Z" fill="#FFD700"/>
+          <rect x="186" y="222" width="28" height="18" rx="4" fill="#F4A460"/>
+          <circle cx="200" cy="210" r="20" fill="#F4A460"/>
+          <ellipse cx="200" cy="194" rx="20" ry="11" fill="#2C1B0E"/>
+          <rect x="185" y="192" width="30" height="8" rx="2" fill="#1A2744"/>
+          <line x1="215" y1="192" x2="222" y2="208" stroke="#FFD700" stroke-width="2.5"/>
+          <circle cx="222" cy="211" r="5" fill="#FFD700"/>
+          <circle cx="194" cy="211" r="3.5" fill="#3A1F00"/>
+          <circle cx="206" cy="211" r="3.5" fill="#3A1F00"/>
+          <path d="M193 218 Q200 225 207 218" stroke="#C0392B" stroke-width="2" fill="none" stroke-linecap="round"/>
+          <ellipse cx="188" cy="218" rx="5" ry="3.5" fill="#FFB3B3" opacity=".6"/>
+          <ellipse cx="212" cy="218" rx="5" ry="3.5" fill="#FFB3B3" opacity=".6"/>
+          <!-- Friends group -->
+          <circle cx="148" cy="210" r="16" fill="#8D5524"/>
+          <ellipse cx="148" cy="197" rx="16" ry="8" fill="#1A1A1A"/>
+          <rect x="135" y="195" width="26" height="6" rx="2" fill="#1A2744"/>
+          <path d="M133 224 Q130 255 128 275 L166 275 Q164 255 163 224Z" fill="#7B5EA7"/>
+          <path d="M138 224 L148 237 L158 224Z" fill="#FFD700"/>
+          <circle cx="143" cy="211" r="3" fill="#3A1F00"/>
+          <circle cx="153" cy="211" r="3" fill="#3A1F00"/>
+          <path d="M143 218 Q148 223 154 218" stroke="#C0392B" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+          <circle cx="252" cy="210" r="16" fill="#FDBCB4"/>
+          <ellipse cx="252" cy="196" rx="17" ry="9" fill="#8B4513"/>
+          <rect x="239" y="195" width="26" height="6" rx="2" fill="#1A2744"/>
+          <path d="M237 224 Q234 255 232 275 L270 275 Q268 255 267 224Z" fill="#2EC4B6"/>
+          <path d="M242 224 L252 237 L262 224Z" fill="#FFD700"/>
+          <circle cx="247" cy="211" r="3" fill="#3A1F00"/>
+          <circle cx="257" cy="211" r="3" fill="#3A1F00"/>
+          <path d="M247 218 Q252 223 258 218" stroke="#C0392B" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+          <!-- Confetti -->
+          <circle cx="80" cy="45" r="5" fill="#FF6B6B"/>
+          <circle cx="320" cy="52" r="4" fill="#2EC4B6"/>
+          <rect x="148" y="28" width="8" height="8" rx="1" fill="#FFD700" transform="rotate(30,148,28)"/>
+          <rect x="248" y="36" width="7" height="7" rx="1" fill="#7B5EA7" transform="rotate(45,248,36)"/>
+          <circle cx="195" cy="22" r="5" fill="#FF8C42"/>
+          <rect x="300" y="40" width="6" height="6" rx="1" fill="#52C574" transform="rotate(20,300,40)"/>
+          <!-- Diploma -->
+          <rect x="224" y="252" width="26" height="36" rx="4" fill="#FFF8DC" transform="rotate(-12,224,252)"/>
+          <line x1="228" y1="262" x2="246" y2="258" stroke="#C0A060" stroke-width="1.5"/>
+          <line x1="228" y1="267" x2="246" y2="263" stroke="#C0A060" stroke-width="1.5"/>
+          <circle cx="237" cy="277" r="5" fill="#FF6B6B"/>
+        </svg>
+      </div>
+
+      <div>
+        <div class="chapter-label">Chapter 01 · Nashik, India 🌺</div>
+        <div class="section-divider" style="background:linear-gradient(90deg,#FF8C42,#FFD700);"></div>
+        <div class="chapter-title">Where the journey began 🎓✨</div>
+        <div class="chapter-desc">
+          Born and raised in beautiful Nashik, I fell in love with computers and pursued my <strong>Bachelor of Engineering in Computer Science</strong> at Sandip Institute of Technology and Research Center. Four years of algorithms, late-night lab sessions, campus friends, and the thrill of building my first programs. 💻
+        </div>
+
+        <div class="skill-grid">
+          <span class="skill-tag" style="background:#FF8C42;">Data Structures & Algorithms</span>
+          <span class="skill-tag" style="background:#7B5EA7;">OOP</span>
+          <span class="skill-tag" style="background:#2EC4B6;">DBMS</span>
+          <span class="skill-tag" style="background:#52C574;">Software Testing & QA</span>
+          <span class="skill-tag" style="background:#FF6B6B;">Machine Learning</span>
+          <span class="skill-tag" style="background:#667eea;">Cloud Computing</span>
+          <span class="skill-tag" style="background:#1A2744;">AI & Robotics</span>
+          <span class="skill-tag" style="background:#F4C842;color:#333;">Business Intelligence</span>
+          <span class="skill-tag" style="background:#2EC4B6;">Computer Networks</span>
+          <span class="skill-tag" style="background:#FF8C42;">Cyber Security</span>
+          <span class="skill-tag" style="background:#7B5EA7;">Software Architecture</span>
+        </div>
+
+        <div class="info-box" style="border-left:5px solid #FF8C42;">
+          <div class="title">🏛️ Bachelor of Engineering — Computer Science</div>
+          <div class="sub">Sandip Institute of Technology & Research Center, Nashik · Graduated June 2020</div>
+        </div>
+
+        <div class="cute-box" style="background:linear-gradient(135deg,#FFF9E6,#FFE8C0);margin-top:14px;border:2px dashed #FFD700;">
+          <div style="font-weight:800;font-size:.9rem;margin-bottom:6px;">🌟 Fun Nashik Memories</div>
+          <div style="font-size:.84rem;opacity:.75;line-height:1.75;">Chai breaks between labs ☕ · Campus fests 🎉 · Vespa rides through Nashik streets 🛵 · Friends who became family 💛</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- CONNECTOR: Vespa Ride to Pune -->
+<div class="connector-strip" style="background:linear-gradient(180deg,#FFE8CC,#E0FFF4);">
+  <div class="connector-label">NEXT STOP</div>
+  <div class="connector-heading">🛵 Packing up & riding to Pune…</div>
+
+  <svg viewBox="0 0 660 140" xmlns="http://www.w3.org/2000/svg" width="100%" style="max-width:760px;margin:0 auto;display:block;">
+    <!-- Road -->
+    <rect y="95" width="660" height="45" fill="#555" rx="4"/>
+    <rect y="114" width="660" height="5" fill="#FFD700"/>
+    <!-- Road dashes -->
+    <rect x="0" y="114" width="45" height="5" fill="#FFD700" rx="2"/>
+    <rect x="90" y="114" width="45" height="5" fill="#FFD700" rx="2"/>
+    <rect x="180" y="114" width="45" height="5" fill="#FFD700" rx="2"/>
+    <rect x="270" y="114" width="45" height="5" fill="#FFD700" rx="2"/>
+    <rect x="360" y="114" width="45" height="5" fill="#FFD700" rx="2"/>
+    <rect x="450" y="114" width="45" height="5" fill="#FFD700" rx="2"/>
+    <rect x="540" y="114" width="45" height="5" fill="#FFD700" rx="2"/>
+    <rect x="630" y="114" width="30" height="5" fill="#FFD700" rx="2"/>
+    <!-- Trees -->
+    <circle cx="45" cy="65" r="22" fill="#52C574"/><rect x="42" y="85" width="7" height="14" fill="#8B4513"/>
+    <circle cx="160" cy="55" r="26" fill="#3DAF66"/><rect x="157" y="78" width="7" height="20" fill="#8B4513"/>
+    <circle cx="480" cy="62" r="20" fill="#52C574"/><rect x="477" y="80" width="6" height="15" fill="#8B4513"/>
+    <circle cx="600" cy="55" r="24" fill="#3DAF66"/><rect x="597" y="76" width="7" height="20" fill="#8B4513"/>
+    <!-- Nashik sign -->
+    <rect x="20" y="30" width="72" height="26" rx="5" fill="white" stroke="#FF8C42" stroke-width="2"/>
+    <text x="56" y="47" text-anchor="middle" font-size="9.5" font-weight="800" fill="#FF8C42" font-family="Nunito">NASHIK 🌺</text>
+    <rect x="55" y="55" width="3" height="42" fill="#888"/>
+    <!-- Pune sign -->
+    <rect x="560" y="28" width="70" height="26" rx="5" fill="white" stroke="#2EC4B6" stroke-width="2"/>
+    <text x="595" y="45" text-anchor="middle" font-size="9.5" font-weight="800" fill="#2EC4B6" font-family="Nunito">PUNE →</text>
+    <rect x="594" y="53" width="3" height="44" fill="#888"/>
+    <!-- Vespa + Shaily -->
+    <g class="vespa-anim" transform="translate(290,62)">
+      <ellipse cx="30" cy="28" rx="38" ry="15" fill="#FF6B6B"/>
+      <path d="M4 24 Q16 4 42 8 Q58 8 62 24Z" fill="#FF6B6B"/>
+      <path d="M42 8 Q58 -2 68 14 L62 24 Q58 8 42 8Z" fill="#CC4444"/>
+      <circle cx="6" cy="36" r="13" fill="#333"/><circle cx="6" cy="36" r="6" fill="#888"/>
+      <circle cx="58" cy="36" r="13" fill="#333"/><circle cx="58" cy="36" r="6" fill="#888"/>
+      <rect x="56" y="0" width="4" height="16" rx="2" fill="#555"/>
+      <rect x="50" y="0" width="15" height="4" rx="2" fill="#555"/>
+      <!-- Shaily on vespa -->
+      <rect x="28" y="-16" width="22" height="28" rx="5" fill="#7B5EA7"/>
+      <rect x="31" y="-18" width="16" height="9" rx="3" fill="#F4A460"/>
+      <circle cx="39" cy="-28" r="14" fill="#F4A460"/>
+      <ellipse cx="39" cy="-39" rx="14" ry="7" fill="#2C1B0E"/>
+      <!-- Helmet -->
+      <ellipse cx="39" cy="-33" rx="16" ry="10" fill="#FF6B6B" opacity=".8"/>
+      <circle cx="33" cy="-28" r="3" fill="#3A1F00"/>
+      <circle cx="45" cy="-28" r="3" fill="#3A1F00"/>
+      <path d="M32 -21 Q39 -16 46 -21" stroke="#C0392B" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+      <ellipse cx="29" cy="-22" rx="4" ry="2.5" fill="#FFB3B3" opacity=".6"/>
+      <ellipse cx="49" cy="-22" rx="4" ry="2.5" fill="#FFB3B3" opacity=".6"/>
+      <!-- Wind -->
+      <line x1="-6" y1="-4" x2="-20" y2="-8" stroke="white" stroke-width="2.2" stroke-linecap="round" opacity=".7"/>
+      <line x1="-6" y1="2" x2="-22" y2="2" stroke="white" stroke-width="2.2" stroke-linecap="round" opacity=".7"/>
+      <line x1="-6" y1="8" x2="-18" y2="12" stroke="white" stroke-width="2.2" stroke-linecap="round" opacity=".7"/>
+      <!-- Bag on back -->
+      <rect x="18" y="-10" width="12" height="16" rx="3" fill="#667eea"/>
+    </g>
+  </svg>
+</div>
+
+
+<!-- ===== CHAPTER 2: INFOSYS PUNE ===== -->
+<section class="chapter bg-pune" id="pune">
+  <div class="float-deco" style="left:-10px;bottom:-10px;">💻</div>
+  <div class="chapter-inner">
+    <div class="two-col fade-in">
+      <div>
+        <div class="chapter-label">Chapter 02 · Infosys, Pune, India · Mar 2021 – Dec 2024 💚</div>
+        <div class="section-divider" style="background:linear-gradient(90deg,#2EC4B6,#52C574);"></div>
+        <div class="chapter-title">4 Years. 4 Big Projects.<br/>Real Impact 💼🚀</div>
+        <div class="chapter-desc">
+          Joined <strong>Infosys</strong> as a Business Analyst & Software Test Engineer — riding my Vespa through Pune's streets every morning ☀️ Worked across music rights, supply chain, e-commerce payments, and retail master data — delivering 35%+ efficiency gains for global giants like <strong>BMG</strong> and <strong>Adidas</strong>.
+        </div>
+
+        <div class="skill-grid">
+          <span class="skill-tag" style="background:#2EC4B6;">SQL (ETL & Complex Joins)</span>
+          <span class="skill-tag" style="background:#667eea;">Power BI</span>
+          <span class="skill-tag" style="background:#FF6B6B;">Python</span>
+          <span class="skill-tag" style="background:#52C574;">Selenium WebDriver</span>
+          <span class="skill-tag" style="background:#FF8C42;">Postman (API Testing)</span>
+          <span class="skill-tag" style="background:#7B5EA7;">TestNG</span>
+          <span class="skill-tag" style="background:#1A2744;">JIRA / Confluence</span>
+          <span class="skill-tag" style="background:#F4C842;color:#333;">Excel / VBA</span>
+          <span class="skill-tag" style="background:#2EC4B6;">Agile / Scrum</span>
+          <span class="skill-tag" style="background:#FF6B6B;">Requirements Gathering</span>
+          <span class="skill-tag" style="background:#52C574;">IBM Sterling OMS 9.4</span>
+          <span class="skill-tag" style="background:#667eea;">Stakeholder Management</span>
+          <span class="skill-tag" style="background:#FF8C42;">UAT Coordination</span>
+          <span class="skill-tag" style="background:#7B5EA7;">CI/CD</span>
+        </div>
+
+        <div class="info-box" style="border-left:5px solid #2EC4B6;margin-top:20px;">
+          <div class="title">🏢 Business Analyst & Software Test Engineer — Infosys</div>
+          <div class="sub">Pune, India · March 2021 – December 2024 · 4 Years</div>
+        </div>
+      </div>
+
+      <!-- Cartoon: Shaily presenting to client -->
+      <div class="scene-wrapper">
+        <svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" width="100%">
+          <rect width="400" height="300" fill="#E8F8F5" rx="20"/>
+          <!-- Whiteboard / screen -->
+          <rect x="30" y="40" width="200" height="130" rx="8" fill="white" stroke="#2EC4B6" stroke-width="3"/>
+          <rect x="38" y="48" width="184" height="115" rx="4" fill="#F0FFFC"/>
+          <!-- Chart on board -->
+          <rect x="48" y="130" width="18" height="26" rx="2" fill="#2EC4B6"/>
+          <rect x="72" y="118" width="18" height="38" rx="2" fill="#52C574"/>
+          <rect x="96" y="108" width="18" height="48" rx="2" fill="#667eea"/>
+          <rect x="120" y="95" width="18" height="61" rx="2" fill="#FF8C42"/>
+          <rect x="144" y="82" width="18" height="74" rx="2" fill="#FF6B6B"/>
+          <rect x="168" y="70" width="18" height="86" rx="2" fill="#7B5EA7"/>
+          <text x="130" y="62" text-anchor="middle" font-size="8" font-weight="800" fill="#1A2744" font-family="Nunito">Sprint Velocity 📈</text>
+          <!-- Arrow pointer -->
+          <line x1="228" y1="90" x2="205" y2="100" stroke="#1A2744" stroke-width="2"/>
+          <polygon points="205,96 205,104 212,100" fill="#1A2744"/>
+          <!-- Infosys badge -->
+          <rect x="280" y="30" width="100" height="28" rx="5" fill="#00529B" opacity=".15"/>
+          <text x="330" y="49" text-anchor="middle" font-size="9" font-weight="900" fill="#00529B" font-family="Nunito">INFOSYS</text>
+          <!-- Desk -->
+          <rect x="20" y="220" width="360" height="14" rx="5" fill="#D4A96A"/>
+          <rect x="40" y="232" width="14" height="55" rx="4" fill="#B8894A"/>
+          <rect x="346" y="232" width="14" height="55" rx="4" fill="#B8894A"/>
+          <!-- Shaily presenting (left) -->
+          <path d="M78 215 Q74 250 72 278 L118 278 Q116 250 122 215Z" fill="#1A2744"/>
+          <rect x="86" y="200" width="22" height="17" rx="4" fill="#F4A460"/>
+          <circle cx="97" cy="190" r="18" fill="#F4A460"/>
+          <ellipse cx="97" cy="175" rx="18" ry="9" fill="#2C1B0E"/>
+          <circle cx="111" cy="175" r="9" fill="#2C1B0E"/>
+          <circle cx="91" cy="191" r="3.5" fill="#3A1F00"/>
+          <circle cx="103" cy="191" r="3.5" fill="#3A1F00"/>
+          <path d="M91 198 Q97 204 103 198" stroke="#C0392B" stroke-width="2" fill="none" stroke-linecap="round"/>
+          <ellipse cx="85" cy="197" rx="5" ry="3" fill="#FFB3B3" opacity=".5"/>
+          <ellipse cx="109" cy="197" rx="5" ry="3" fill="#FFB3B3" opacity=".5"/>
+          <!-- Pointer in hand -->
+          <line x1="118" y1="205" x2="148" y2="120" stroke="#1A2744" stroke-width="2.5" stroke-linecap="round"/>
+          <!-- Speech bubble -->
+          <rect x="130" y="148" width="160" height="44" rx="10" fill="white" stroke="#2EC4B6" stroke-width="2"/>
+          <polygon points="140,192 128,208 160,192" fill="white" stroke="#2EC4B6" stroke-width="2"/>
+          <text x="210" y="167" text-anchor="middle" font-size="8.5" font-weight="800" fill="#1A2744" font-family="Nunito">35% efficiency gain! 🎉</text>
+          <text x="210" y="182" text-anchor="middle" font-size="8" fill="#555" font-family="Nunito">98% test coverage ✅</text>
+          <!-- Client person right -->
+          <path d="M300 215 Q297 250 295 278 L340 278 Q338 250 342 215Z" fill="#334"/>
+          <rect x="307" y="200" width="20" height="17" rx="4" fill="#FDBCB4"/>
+          <circle cx="317" cy="190" r="18" fill="#FDBCB4"/>
+          <ellipse cx="317" cy="175" rx="18" ry="9" fill="#5C3A1E"/>
+          <circle cx="311" cy="191" r="3.5" fill="#3A1F00"/>
+          <circle cx="323" cy="191" r="3.5" fill="#3A1F00"/>
+          <path d="M311 198 Q317 203 323 198" stroke="#C0392B" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+          <!-- Laptop on desk -->
+          <rect x="248" y="196" width="60" height="38" rx="4" fill="#999"/>
+          <rect x="252" y="200" width="52" height="28" rx="2" fill="#1A2744"/>
+          <rect x="238" y="232" width="80" height="6" rx="3" fill="#888"/>
+        </svg>
+      </div>
+    </div>
+
+    <!-- 4 Project Cards -->
+    <div class="fade-in" style="margin-top:52px;">
+      <div style="text-align:center;margin-bottom:24px;">
+        <div class="chapter-label" style="display:inline-block;">🏗️ 4 Infosys Projects</div>
+        <div style="font-family:'Playfair Display',serif;font-size:1.9rem;font-weight:900;margin-top:6px;">Real Clients · Real Impact 🌍</div>
+      </div>
+      <div class="project-cards">
+        <!-- BMG Capture -->
+        <div class="project-card">
+          <div class="project-icon">🎵</div>
+          <div class="project-name">BMG Capture App — Music Rights</div>
+          <div class="project-desc">Led stakeholder workshops to document 50+ metadata rules for the world's 4th largest music publisher. Automated 300+ regression tests, built Power BI dashboards tracking copyright across 15 territories.</div>
+          <div>
+            <span class="stat-badge">✅ 92.7% royalty accuracy</span>
+            <span class="stat-badge">⚡ 35% faster regression</span>
+            <span class="stat-badge">🌍 15 territories</span>
+          </div>
+          <div class="skill-grid" style="margin-top:10px;">
+            <span class="skill-tag" style="background:#2EC4B6;font-size:.7rem;padding:4px 10px;">SQL Pipelines</span>
+            <span class="skill-tag" style="background:#667eea;font-size:.7rem;padding:4px 10px;">Power BI</span>
+            <span class="skill-tag" style="background:#FF6B6B;font-size:.7rem;padding:4px 10px;">Python/Selenium</span>
+            <span class="skill-tag" style="background:#1A2744;font-size:.7rem;padding:4px 10px;">JIRA</span>
+          </div>
+        </div>
+        <!-- BMG Supply Chain -->
+        <div class="project-card">
+          <div class="project-icon">🚚</div>
+          <div class="project-name">BMG Supply Chain — Music Distribution</div>
+          <div class="project-desc">Built SQL ETL pipelines processing 20M+ SKUs. Developed Python forecasting models for procurement strategy. Validated 200+ APIs for Spotify & Apple Music integrations — zero defects across 3 releases.</div>
+          <div>
+            <span class="stat-badge">📦 20M+ SKUs processed</span>
+            <span class="stat-badge">🎯 0 defects in prod</span>
+            <span class="stat-badge">📉 25% fewer delays</span>
+          </div>
+          <div class="skill-grid" style="margin-top:10px;">
+            <span class="skill-tag" style="background:#FF6B6B;font-size:.7rem;padding:4px 10px;">ETL / SQL</span>
+            <span class="skill-tag" style="background:#52C574;font-size:.7rem;padding:4px 10px;">Python</span>
+            <span class="skill-tag" style="background:#FF8C42;font-size:.7rem;padding:4px 10px;">Postman API</span>
+            <span class="skill-tag" style="background:#7B5EA7;font-size:.7rem;padding:4px 10px;">Excel VBA</span>
+          </div>
+        </div>
+        <!-- Adidas Payment -->
+        <div class="project-card">
+          <div class="project-icon">👟</div>
+          <div class="project-name">Adidas Payment Track — E-Commerce OMS</div>
+          <div class="project-desc">Translated 30+ payment business rules into technical specs for Adidas. Automated payment validation flows using TestNG. Conducted SQL root cause analysis on 15+ critical defects.</div>
+          <div>
+            <span class="stat-badge">💳 100% UAT coverage</span>
+            <span class="stat-badge">⚡ 40% less validation time</span>
+            <span class="stat-badge">🛡️ 30% more stable</span>
+          </div>
+          <div class="skill-grid" style="margin-top:10px;">
+            <span class="skill-tag" style="background:#7B5EA7;font-size:.7rem;padding:4px 10px;">TestNG</span>
+            <span class="skill-tag" style="background:#2EC4B6;font-size:.7rem;padding:4px 10px;">SQL Root Cause</span>
+            <span class="skill-tag" style="background:#FF8C42;font-size:.7rem;padding:4px 10px;">Power BI</span>
+          </div>
+        </div>
+        <!-- Adidas NAC -->
+        <div class="project-card">
+          <div class="project-icon">🗂️</div>
+          <div class="project-name">Adidas NAC Upgrade — Master Data</div>
+          <div class="project-desc">Optimized SQL validation logic for 10K+ product articles. Led cross-browser testing across 10+ devices for a global rollout. Achieved 90% JIRA defect closure rate.</div>
+          <div>
+            <span class="stat-badge">🗃️ 10K+ articles</span>
+            <span class="stat-badge">📱 10+ devices tested</span>
+            <span class="stat-badge">📉 20% fewer sprint delays</span>
+          </div>
+          <div class="skill-grid" style="margin-top:10px;">
+            <span class="skill-tag" style="background:#52C574;font-size:.7rem;padding:4px 10px;">SQL Validation</span>
+            <span class="skill-tag" style="background:#1A2744;font-size:.7rem;padding:4px 10px;">Cross-Browser QA</span>
+            <span class="skill-tag" style="background:#667eea;font-size:.7rem;padding:4px 10px;">JIRA Kanban</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- CONNECTOR: Flight to USA -->
+<div class="connector-strip" style="background:linear-gradient(160deg,#C8F5E8,#DBEAFE);">
+  <div class="connector-label">THE BIG LEAP ✈️</div>
+  <div class="connector-heading">After 4 incredible years… flying to Cleveland, USA! 🇺🇸</div>
+
+  <svg viewBox="0 0 700 185" xmlns="http://www.w3.org/2000/svg" width="100%" style="max-width:800px;margin:0 auto;display:block;">
+    <defs>
+      <linearGradient id="skyg" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#87CEEB"/>
+        <stop offset="100%" stop-color="#E0F0FF"/>
+      </linearGradient>
+    </defs>
+    <rect width="700" height="185" fill="url(#skyg)"/>
+    <!-- Clouds -->
+    <ellipse cx="80" cy="50" rx="42" ry="20" fill="white" opacity=".85"/>
+    <ellipse cx="114" cy="38" rx="35" ry="18" fill="white" opacity=".85"/>
+    <ellipse cx="55" cy="42" rx="28" ry="15" fill="white" opacity=".85"/>
+    <ellipse cx="560" cy="68" rx="52" ry="22" fill="white" opacity=".85"/>
+    <ellipse cx="600" cy="55" rx="38" ry="18" fill="white" opacity=".85"/>
+    <ellipse cx="525" cy="60" rx="30" ry="15" fill="white" opacity=".85"/>
+    <ellipse cx="300" cy="28" rx="36" ry="14" fill="white" opacity=".65"/>
+    <!-- India -->
+    <ellipse cx="62" cy="174" rx="82" ry="38" fill="#52C574" opacity=".75"/>
+    <text x="62" y="172" text-anchor="middle" font-size="10" font-weight="800" fill="white" font-family="Nunito">PUNE 🇮🇳</text>
+    <!-- USA -->
+    <ellipse cx="638" cy="174" rx="82" ry="38" fill="#667eea" opacity=".75"/>
+    <text x="638" y="172" text-anchor="middle" font-size="10" font-weight="800" fill="white" font-family="Nunito">CLEVELAND 🇺🇸</text>
+    <!-- Path -->
+    <path d="M122 150 Q350 18 578 145" stroke="#FFD700" stroke-width="2.5" fill="none" stroke-dasharray="11,6"/>
+    <!-- Plane -->
+    <g class="plane-anim" transform="translate(294,58)">
+      <ellipse cx="0" cy="0" rx="58" ry="13" fill="white" stroke="#1A2744" stroke-width="1.5"/>
+      <path d="M-12 0 L22 -30 L38 -22 L12 0Z" fill="#E8E8E8" stroke="#1A2744" stroke-width="1"/>
+      <path d="M-12 0 L22 30 L38 22 L12 0Z" fill="#E8E8E8" stroke="#1A2744" stroke-width="1"/>
+      <path d="M-46 0 L-58 -20 L-40 -11Z" fill="#E8E8E8" stroke="#1A2744" stroke-width="1"/>
+      <!-- Windows -->
+      <rect x="-17" y="-6" width="9" height="7" rx="2" fill="#87CEEB"/>
+      <rect x="-4" y="-6" width="9" height="7" rx="2" fill="#87CEEB"/>
+      <rect x="9" y="-6" width="9" height="7" rx="2" fill="#87CEEB"/>
+      <!-- Shaily in window -->
+      <circle cx="-12" cy="-2.5" r="3.5" fill="#F4A460"/>
+      <circle cx="-10" cy="-4" r="1.5" fill="#2C1B0E"/>
+      <!-- Engines -->
+      <ellipse cx="16" cy="-17" rx="9" ry="4" fill="#999"/>
+      <ellipse cx="16" cy="17" rx="9" ry="4" fill="#999"/>
+      <!-- Trails -->
+      <line x1="-64" y1="-1" x2="-88" y2="-4" stroke="white" stroke-width="3.5" opacity=".85" stroke-linecap="round"/>
+      <line x1="-64" y1="1" x2="-90" y2="4" stroke="white" stroke-width="3.5" opacity=".65" stroke-linecap="round"/>
+    </g>
+    <!-- Luggage emoji -->
+    <text x="128" y="148" font-size="18">🧳</text>
+    <text x="158" y="142" font-size="14">💻</text>
+  </svg>
+</div>
+
+
+<!-- ===== CHAPTER 3: CLEVELAND STATE ===== -->
+<section class="chapter bg-usa" id="usa">
+  <div class="float-deco" style="right:-10px;top:20px;">❄️</div>
+  <div class="chapter-inner">
+    <div class="two-col fade-in">
+
+      <!-- Snowy campus scene -->
+      <div class="scene-wrapper">
+        <svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" width="100%">
+          <rect width="400" height="300" fill="#D6EAFF" rx="20"/>
+          <!-- Snow ground -->
+          <rect x="0" y="255" width="400" height="50" fill="white"/>
+          <ellipse cx="200" cy="255" rx="210" ry="18" fill="white"/>
+          <!-- Building -->
+          <rect x="65" y="120" width="270" height="140" fill="#B0C4DE"/>
+          <rect x="65" y="108" width="270" height="20" fill="#8FA8C8"/>
+          <!-- Pillars -->
+          <rect x="82" y="108" width="14" height="140" fill="#9BB0CA"/>
+          <rect x="122" y="108" width="14" height="140" fill="#9BB0CA"/>
+          <rect x="264" y="108" width="14" height="140" fill="#9BB0CA"/>
+          <rect x="304" y="108" width="14" height="140" fill="#9BB0CA"/>
+          <!-- Clock tower -->
+          <rect x="178" y="58" width="44" height="58" fill="#9BB0CA"/>
+          <rect x="173" y="52" width="54" height="12" fill="#8FA8C8"/>
+          <polygon points="200,26 173,52 227,52" fill="#8FA8C8"/>
+          <circle cx="200" cy="86" r="15" fill="white" stroke="#1A2744" stroke-width="1.5"/>
+          <line x1="200" y1="86" x2="200" y2="75" stroke="#1A2744" stroke-width="2"/>
+          <line x1="200" y1="86" x2="209" y2="86" stroke="#1A2744" stroke-width="2"/>
+          <!-- Windows -->
+          <rect x="88" y="136" width="30" height="34" fill="#87CEEB" rx="3"/>
+          <rect x="138" y="136" width="30" height="34" fill="#87CEEB" rx="3"/>
+          <rect x="232" y="136" width="30" height="34" fill="#87CEEB" rx="3"/>
+          <rect x="282" y="136" width="30" height="34" fill="#87CEEB" rx="3"/>
+          <!-- Door -->
+          <rect x="178" y="213" width="44" height="48" rx="4" fill="#5C3A00"/>
+          <circle cx="216" cy="238" r="4" fill="#FFD700"/>
+          <!-- Snow on roof -->
+          <ellipse cx="200" cy="108" rx="138" ry="10" fill="white" opacity=".75"/>
+          <ellipse cx="200" cy="58" rx="28" ry="8" fill="white" opacity=".75"/>
+          <!-- CSU sign -->
+          <rect x="140" y="30" width="120" height="20" rx="4" fill="#00529B"/>
+          <text x="200" y="44" text-anchor="middle" font-size="8.5" font-weight="900" fill="white" font-family="Nunito">CLEVELAND STATE UNIV.</text>
+          <!-- Snowflakes -->
+          <text x="25" y="75" font-size="17" fill="#87CEEB">❄</text>
+          <text x="348" y="65" font-size="15" fill="#87CEEB">❄</text>
+          <text x="55" y="165" font-size="13" fill="#87CEEB">❄</text>
+          <text x="358" y="175" font-size="17" fill="#87CEEB">❄</text>
+          <text x="148" y="48" font-size="13" fill="#87CEEB">❄</text>
+          <text x="254" y="44" font-size="15" fill="#87CEEB">❄</text>
+          <text x="372" y="120" font-size="11" fill="#87CEEB">❄</text>
+          <text x="18" y="225" font-size="13" fill="#87CEEB">❄</text>
+          <text x="368" y="240" font-size="11" fill="#87CEEB">❄</text>
+          <!-- Shaily in winter coat -->
+          <path d="M182 252 Q179 270 177 288 L222 288 Q220 270 218 252Z" fill="#E74C3C"/>
+          <path d="M182 252 L200 266 L218 252Z" fill="#C0392B"/>
+          <rect x="188" y="238" width="24" height="17" rx="5" fill="#F4A460"/>
+          <!-- Scarf -->
+          <rect x="183" y="248" width="34" height="10" rx="5" fill="#FFD700"/>
+          <circle cx="200" cy="227" r="18" fill="#F4A460"/>
+          <ellipse cx="200" cy="213" rx="18" ry="9" fill="#2C1B0E"/>
+          <!-- Winter hat -->
+          <ellipse cx="200" cy="213" rx="20" ry="10" fill="#E74C3C"/>
+          <rect x="180" y="208" width="40" height="8" rx="4" fill="#E74C3C"/>
+          <circle cx="200" cy="200" r="5.5" fill="white"/>
+          <circle cx="194" cy="228" r="3" fill="#3A1F00"/>
+          <circle cx="206" cy="228" r="3" fill="#3A1F00"/>
+          <path d="M193 235 Q200 241 207 235" stroke="#C0392B" stroke-width="2" fill="none" stroke-linecap="round"/>
+          <!-- Rosy cold cheeks -->
+          <ellipse cx="188" cy="232" rx="6" ry="4" fill="#FF9999" opacity=".55"/>
+          <ellipse cx="212" cy="232" rx="6" ry="4" fill="#FF9999" opacity=".55"/>
+          <!-- Stack of books -->
+          <rect x="219" y="257" width="20" height="26" rx="2" fill="#7B5EA7"/>
+          <rect x="221" y="255" width="20" height="26" rx="2" fill="#2EC4B6"/>
+          <rect x="223" y="253" width="20" height="26" rx="2" fill="#FF8C42"/>
+          <!-- Coffee cup -->
+          <rect x="160" y="260" width="16" height="20" rx="3" fill="#F5F5DC"/>
+          <path d="M176 264 Q182 264 182 270 Q182 276 176 276" stroke="#888" stroke-width="2" fill="none"/>
+          <rect x="160" y="258" width="16" height="6" rx="1" fill="#FF8C42"/>
+          <line x1="164" y1="255" x2="163" y2="250" stroke="#888" stroke-width="1.5" stroke-linecap="round"/>
+          <line x1="168" y1="254" x2="168" y2="249" stroke="#888" stroke-width="1.5" stroke-linecap="round"/>
+          <!-- US flag -->
+          <rect x="340" y="70" width="24" height="15" fill="#B22234"/>
+          <rect x="340" y="72" width="24" height="2.2" fill="white"/>
+          <rect x="340" y="77" width="24" height="2.2" fill="white"/>
+          <rect x="340" y="81" width="11" height="5" fill="#3C3B6E"/>
+          <rect x="338" y="70" width="2.5" height="24" fill="#555"/>
+        </svg>
+      </div>
+
+      <div>
+        <div class="chapter-label">Chapter 03 · Cleveland, Ohio, USA · 2024–2026 ❄️</div>
+        <div class="section-divider" style="background:linear-gradient(90deg,#667eea,#764ba2);"></div>
+        <div class="chapter-title">Master's in the Snow ❄️🎓<br/>Cleveland State University</div>
+        <div class="chapter-desc">
+          Landed in Cleveland, Ohio — beautiful, snowy, and full of energy! Enrolled in the <strong>MS Information Systems</strong> program at Monte Ahuja College of Business, CSU. Tackling enterprise databases, business intelligence, data mining, and advanced systems design while soaking up campus life and the Cleveland vibe. 🏙️
+        </div>
+
+        <div class="skill-grid">
+          <span class="skill-tag" style="background:#667eea;">Enterprise Databases</span>
+          <span class="skill-tag" style="background:#7B5EA7;">Data Mining & BI</span>
+          <span class="skill-tag" style="background:#2EC4B6;">Advanced Analysis & Design</span>
+          <span class="skill-tag" style="background:#52C574;">Business Analysis</span>
+          <span class="skill-tag" style="background:#FF8C42;">OOP (Advanced)</span>
+          <span class="skill-tag" style="background:#FF6B6B;">Network & Security</span>
+          <span class="skill-tag" style="background:#1A2744;">BI Systems</span>
+          <span class="skill-tag" style="background:#F4C842;color:#333;">Systems Architecture</span>
+        </div>
+
+        <div class="info-box" style="border-left:5px solid #667eea;">
+          <div class="title">🏛️ Master of Science — Information Systems</div>
+          <div class="sub">Monte Ahuja College of Business · Cleveland State University · Expected Dec 2026</div>
+        </div>
+
+        <div class="cute-box" style="background:linear-gradient(135deg,#EEF2FF,#DBEAFE);margin-top:14px;border:2px dashed #667eea;">
+          <div style="font-weight:800;font-size:.9rem;margin-bottom:6px;">🌨️ Enjoying Cleveland!</div>
+          <div style="font-size:.84rem;opacity:.75;line-height:1.75;">Bundled up in snow ❄️ · Downtown Cleveland adventures 🏙️ · Late-night study sessions ☕ · New friends, new memories 💙</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ===== CHAPTER 4: CITY OF UNIVERSITY HEIGHTS ===== -->
+<section class="chapter bg-now" id="internship">
+  <div class="float-deco" style="right:10px;top:20px;">🏛️</div>
+  <div class="chapter-inner">
+    <div class="two-col fade-in">
+      <div>
+        <div class="chapter-label">Chapter 04 · University Heights, Ohio · May 2026 – Present 🌸</div>
+        <div class="section-divider" style="background:linear-gradient(90deg,#FF6B6B,#FF8C42);"></div>
+        <div class="chapter-title">Admin Intern @ City of<br/>University Heights 🏛️✨</div>
+        <div class="chapter-desc">
+          Riding my Vespa again — this time to City Hall! Partnering with the Mayor's office and 3 department stakeholder groups to modernize municipal technology and drive digital transformation for the community. Bridging business needs and tech solutions, just like I did at Infosys — but now for the citizens of Ohio! 🗳️
+        </div>
+
+        <div class="skill-grid">
+          <span class="skill-tag" style="background:#FF6B6B;">Stakeholder Management</span>
+          <span class="skill-tag" style="background:#FF8C42;">Requirements Documentation</span>
+          <span class="skill-tag" style="background:#7B5EA7;">UAT & Defect Tracking</span>
+          <span class="skill-tag" style="background:#2EC4B6;">Website Administration</span>
+          <span class="skill-tag" style="background:#52C574;">Digital Transformation</span>
+          <span class="skill-tag" style="background:#667eea;">Technology Procurement</span>
+          <span class="skill-tag" style="background:#1A2744;">Budget Planning</span>
+          <span class="skill-tag" style="background:#F4C842;color:#333;">Cross-Dept Coordination</span>
+          <span class="skill-tag" style="background:#FF6B6B;">QA & Content Updates</span>
+        </div>
+
+        <div class="info-box" style="border-left:5px solid #FF6B6B;">
+          <div class="title">🏛️ Administrative Intern — City of University Heights, Ohio</div>
+          <div class="sub">May 2026 – Present · University Heights, Ohio</div>
+        </div>
+
+        <div style="margin-top:18px;padding:18px 20px;background:white;border-radius:16px;box-shadow:0 4px 20px rgba(0,0,0,.07);">
+          <div style="font-weight:800;font-size:.95rem;margin-bottom:10px;">🎯 What I'm doing here</div>
+          <div class="checklist">
+            ✅ &nbsp;Partner with Mayor's office on digital strategy alignment<br/>
+            ✅ &nbsp;Logged & tracked 50+ defects for website modernization project<br/>
+            ✅ &nbsp;Leading a 6-month, 50+ page digital modernization initiative<br/>
+            ✅ &nbsp;Tech procurement & budget planning for vendor selection<br/>
+            ✅ &nbsp;Primary tech liaison between stakeholders & dev team<br/>
+            ✅ &nbsp;Monitoring usability to improve citizen service delivery
+          </div>
+        </div>
+      </div>
+
+      <!-- Scene: Vespa to City Hall -->
+      <div class="scene-wrapper">
+        <svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" width="100%">
+          <rect width="400" height="300" fill="#FFF0F8" rx="20"/>
+          <!-- City hall building -->
+          <rect x="170" y="60" width="210" height="210" fill="#E8D0F8" rx="6"/>
+          <rect x="170" y="50" width="210" height="20" fill="#D0A8E8"/>
+          <!-- Columns -->
+          <rect x="185" y="50" width="12" height="210" fill="#C8A0D8"/>
+          <rect x="215" y="50" width="12" height="210" fill="#C8A0D8"/>
+          <rect x="328" y="50" width="12" height="210" fill="#C8A0D8"/>
+          <rect x="358" y="50" width="12" height="210" fill="#C8A0D8"/>
+          <!-- Windows -->
+          <rect x="198" y="80" width="28" height="28" fill="#87CEEB" rx="3"/>
+          <rect x="238" y="80" width="28" height="28" fill="#87CEEB" rx="3"/>
+          <rect x="278" y="80" width="28" height="28" fill="#87CEEB" rx="3"/>
+          <rect x="318" y="80" width="28" height="28" fill="#87CEEB" rx="3"/>
+          <rect x="198" y="122" width="28" height="28" fill="#87CEEB" rx="3"/>
+          <rect x="238" y="122" width="28" height="28" fill="#FFD700" rx="3"/>
+          <rect x="278" y="122" width="28" height="28" fill="#87CEEB" rx="3"/>
+          <rect x="318" y="122" width="28" height="28" fill="#87CEEB" rx="3"/>
+          <!-- Door -->
+          <rect x="245" y="220" width="50" height="50" rx="4" fill="#5C3A00"/>
+          <circle cx="287" cy="246" r="3.5" fill="#FFD700"/>
+          <!-- City sign -->
+          <rect x="175" y="22" width="200" height="24" rx="5" fill="#7B5EA7"/>
+          <text x="275" y="38" text-anchor="middle" font-size="8" font-weight="900" fill="white" font-family="Nunito">CITY OF UNIVERSITY HEIGHTS</text>
+          <!-- Road -->
+          <rect x="0" y="245" width="200" height="55" fill="#666"/>
+          <rect x="0" y="265" width="200" height="5" fill="#FFD700"/>
+          <!-- Road dashes -->
+          <rect x="0" y="265" width="35" height="5" fill="#FFD700" rx="2"/>
+          <rect x="55" y="265" width="35" height="5" fill="#FFD700" rx="2"/>
+          <rect x="110" y="265" width="35" height="5" fill="#FFD700" rx="2"/>
+          <rect x="165" y="265" width="35" height="5" fill="#FFD700" rx="2"/>
+          <!-- Tree -->
+          <circle cx="35" cy="215" r="22" fill="#52C574"/>
+          <rect x="32" y="234" width="7" height="14" fill="#8B4513"/>
+          <circle cx="135" cy="220" r="18" fill="#3DAF66"/>
+          <rect x="132" y="235" width="6" height="12" fill="#8B4513"/>
+          <!-- Vespa -->
+          <g class="vespa-anim" transform="translate(48,218)">
+            <ellipse cx="30" cy="25" rx="35" ry="13" fill="#FF6B6B"/>
+            <path d="M4 22 Q14 4 38 7 Q54 7 58 22Z" fill="#FF6B6B"/>
+            <path d="M38 7 Q54 -2 64 12 L58 22 Q54 7 38 7Z" fill="#CC3333"/>
+            <circle cx="6" cy="33" r="12" fill="#333"/><circle cx="6" cy="33" r="5.5" fill="#888"/>
+            <circle cx="55" cy="33" r="12" fill="#333"/><circle cx="55" cy="33" r="5.5" fill="#888"/>
+            <rect x="54" y="1" width="4" height="14" rx="2" fill="#555"/>
+            <rect x="49" y="1" width="13" height="4" rx="2" fill="#555"/>
+            <!-- Shaily -->
+            <rect x="27" y="-12" width="20" height="26" rx="4" fill="#FF6B6B"/>
+            <rect x="30" y="-14" width="14" height="8" rx="3" fill="#F4A460"/>
+            <circle cx="37" cy="-24" r="13" fill="#F4A460"/>
+            <ellipse cx="37" cy="-33" rx="13" ry="7" fill="#2C1B0E"/>
+            <ellipse cx="37" cy="-29" rx="14" ry="8" fill="#FF8C42" opacity=".75"/>
+            <circle cx="32" cy="-23" r="2.8" fill="#3A1F00"/>
+            <circle cx="42" cy="-23" r="2.8" fill="#3A1F00"/>
+            <path d="M31 -17 Q37 -12 43 -17" stroke="#C0392B" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+            <ellipse cx="28" cy="-18" rx="3.5" ry="2.2" fill="#FFB3B3" opacity=".6"/>
+            <ellipse cx="46" cy="-18" rx="3.5" ry="2.2" fill="#FFB3B3" opacity=".6"/>
+            <!-- Wind lines -->
+            <line x1="-5" y1="-3" x2="-18" y2="-6" stroke="white" stroke-width="2" stroke-linecap="round" opacity=".7"/>
+            <line x1="-5" y1="3" x2="-20" y2="3" stroke="white" stroke-width="2" stroke-linecap="round" opacity=".7"/>
+          </g>
+          <!-- Speech bubble -->
+          <rect x="8" y="130" width="150" height="46" rx="10" fill="white" stroke="#FF6B6B" stroke-width="2"/>
+          <polygon points="82,176 70,194 100,176" fill="white" stroke="#FF6B6B" stroke-width="2"/>
+          <text x="83" y="148" text-anchor="middle" font-size="8.5" font-weight="800" fill="#1A2744" font-family="Nunito">Driving digital change</text>
+          <text x="83" y="162" text-anchor="middle" font-size="8.5" font-weight="700" fill="#FF6B6B" font-family="Nunito">for the community! 💪🏛️</text>
+        </svg>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ===== CHAPTER 5: FUTURE GOALS ===== -->
+<section class="chapter bg-future" id="future">
+  <div class="float-deco" style="right:10px;bottom:10px;">🌟</div>
+  <div class="chapter-inner">
+    <div style="text-align:center;margin-bottom:46px;" class="fade-in">
+      <div class="chapter-label">What's Next 🚀</div>
+      <div class="section-divider" style="background:linear-gradient(90deg,#52C574,#2EC4B6);margin:12px auto;"></div>
+      <div class="chapter-title">My Next Chapter 🌟</div>
+      <div class="chapter-desc" style="margin:0 auto;text-align:center;">
+        I'm actively seeking <strong>full-time Business Analyst · Project Coordinator · Data Analyst</strong> roles in the US — ready to bring 4+ years of global enterprise experience, analytical depth, and people-first collaboration to an amazing team. 🎯
+      </div>
+    </div>
+
+    <div class="goals-grid fade-in">
+      <div class="goal-card">
+        <span class="goal-icon">📊</span>
+        <div class="goal-title">Business Analysis & Strategy</div>
+        <div class="goal-text">Translating complex business problems into structured, testable, data-driven solutions — my superpower from BMG to Adidas to City Hall.</div>
+      </div>
+      <div class="goal-card">
+        <span class="goal-icon">🗃️</span>
+        <div class="goal-title">Data & BI Systems</div>
+        <div class="goal-text">Building SQL pipelines, Power BI dashboards, and Excel VBA reports that give leaders the insights they need to move fast and confidently.</div>
+      </div>
+      <div class="goal-card">
+        <span class="goal-icon">🤝</span>
+        <div class="goal-title">Stakeholder & Project Management</div>
+        <div class="goal-text">Running Agile sprints, JIRA boards, UAT coordination, and stakeholder workshops across global teams — I thrive in cross-functional environments.</div>
+      </div>
+      <div class="goal-card">
+        <span class="goal-icon">🌍</span>
+        <div class="goal-title">Global & Cultural Perspective</div>
+        <div class="goal-text">Having worked across India and the US — from a global music giant to a local Ohio government — I bring empathy, adaptability, and a truly international lens.</div>
+      </div>
+    </div>
+
+    <!-- Full skill summary -->
+    <div style="margin-top:58px;text-align:center;" class="fade-in">
+      <div style="font-family:'Playfair Display',serif;font-size:1.9rem;font-weight:900;margin-bottom:22px;">🛠️ Full Toolkit</div>
+
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px;text-align:left;">
+        <div style="background:white;border-radius:18px;padding:22px;box-shadow:0 6px 24px rgba(0,0,0,.07);">
+          <div style="font-weight:900;font-size:.85rem;margin-bottom:12px;color:#2EC4B6;">📋 Business & Project Management</div>
+          <div class="skill-grid">
+            <span class="skill-tag" style="background:#2EC4B6;font-size:.72rem;padding:5px 11px;">Requirements Gathering</span>
+            <span class="skill-tag" style="background:#52C574;font-size:.72rem;padding:5px 11px;">Agile / Scrum</span>
+            <span class="skill-tag" style="background:#2EC4B6;font-size:.72rem;padding:5px 11px;">Sprint Planning</span>
+            <span class="skill-tag" style="background:#52C574;font-size:.72rem;padding:5px 11px;">Stakeholder Mgmt</span>
+            <span class="skill-tag" style="background:#2EC4B6;font-size:.72rem;padding:5px 11px;">UAT Coordination</span>
+            <span class="skill-tag" style="background:#52C574;font-size:.72rem;padding:5px 11px;">Change Management</span>
+            <span class="skill-tag" style="background:#2EC4B6;font-size:.72rem;padding:5px 11px;">Roadmap Planning</span>
+            <span class="skill-tag" style="background:#52C574;font-size:.72rem;padding:5px 11px;">KPI Development</span>
+          </div>
+        </div>
+        <div style="background:white;border-radius:18px;padding:22px;box-shadow:0 6px 24px rgba(0,0,0,.07);">
+          <div style="font-weight:900;font-size:.85rem;margin-bottom:12px;color:#667eea;">📊 Data & Business Intelligence</div>
+          <div class="skill-grid">
+            <span class="skill-tag" style="background:#667eea;font-size:.72rem;padding:5px 11px;">SQL (ETL, Joins)</span>
+            <span class="skill-tag" style="background:#7B5EA7;font-size:.72rem;padding:5px 11px;">Power BI</span>
+            <span class="skill-tag" style="background:#667eea;font-size:.72rem;padding:5px 11px;">Excel / VBA</span>
+            <span class="skill-tag" style="background:#7B5EA7;font-size:.72rem;padding:5px 11px;">MySQL / Oracle</span>
+            <span class="skill-tag" style="background:#667eea;font-size:.72rem;padding:5px 11px;">PostgreSQL</span>
+            <span class="skill-tag" style="background:#7B5EA7;font-size:.72rem;padding:5px 11px;">MongoDB</span>
+            <span class="skill-tag" style="background:#667eea;font-size:.72rem;padding:5px 11px;">Data Validation</span>
+          </div>
+        </div>
+        <div style="background:white;border-radius:18px;padding:22px;box-shadow:0 6px 24px rgba(0,0,0,.07);">
+          <div style="font-weight:900;font-size:.85rem;margin-bottom:12px;color:#FF6B6B;">🧪 QA & Automation</div>
+          <div class="skill-grid">
+            <span class="skill-tag" style="background:#FF6B6B;font-size:.72rem;padding:5px 11px;">Python</span>
+            <span class="skill-tag" style="background:#FF8C42;font-size:.72rem;padding:5px 11px;">Selenium WebDriver</span>
+            <span class="skill-tag" style="background:#FF6B6B;font-size:.72rem;padding:5px 11px;">TestNG</span>
+            <span class="skill-tag" style="background:#FF8C42;font-size:.72rem;padding:5px 11px;">Postman API</span>
+            <span class="skill-tag" style="background:#FF6B6B;font-size:.72rem;padding:5px 11px;">Cross-Browser Testing</span>
+            <span class="skill-tag" style="background:#FF8C42;font-size:.72rem;padding:5px 11px;">Defect Tracking</span>
+            <span class="skill-tag" style="background:#FF6B6B;font-size:.72rem;padding:5px 11px;">CI/CD</span>
+          </div>
+        </div>
+        <div style="background:white;border-radius:18px;padding:22px;box-shadow:0 6px 24px rgba(0,0,0,.07);">
+          <div style="font-weight:900;font-size:.85rem;margin-bottom:12px;color:#FF8C42;">🔧 Tools & Platforms</div>
+          <div class="skill-grid">
+            <span class="skill-tag" style="background:#FF8C42;font-size:.72rem;padding:5px 11px;">JIRA / Confluence</span>
+            <span class="skill-tag" style="background:#F4C842;color:#333;font-size:.72rem;padding:5px 11px;">Trello / Kanban</span>
+            <span class="skill-tag" style="background:#FF8C42;font-size:.72rem;padding:5px 11px;">MS Office Suite</span>
+            <span class="skill-tag" style="background:#F4C842;color:#333;font-size:.72rem;padding:5px 11px;">IBM Sterling OMS 9.4</span>
+            <span class="skill-tag" style="background:#FF8C42;font-size:.72rem;padding:5px 11px;">Microservices</span>
+            <span class="skill-tag" style="background:#F4C842;color:#333;font-size:.72rem;padding:5px 11px;">Web Services</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- FOOTER -->
+<footer class="footer">
+  <!-- Cute waving Shaily -->
+  <div style="margin-bottom:26px;">
+    <svg viewBox="0 0 170 185" width="130" xmlns="http://www.w3.org/2000/svg" style="display:inline-block;" class="float-anim">
+      <ellipse cx="85" cy="178" rx="50" ry="9" fill="rgba(255,255,255,.12)"/>
+      <path d="M55 125 Q51 158 49 178 L121 178 Q119 158 115 125Z" fill="#1A2744"/>
+      <rect x="64" y="110" width="22" height="17" rx="4" fill="#F4A460"/>
+      <path d="M55 128 Q36 142 32 168 L46 172 Q50 152 60 138Z" fill="#1A2744"/>
+      <path d="M115 128 Q134 142 138 168 L124 172 Q120 152 110 138Z" fill="#1A2744"/>
+      <!-- Waving hand right -->
+      <circle cx="139" cy="166" r="11" fill="#F4A460"/>
+      <line x1="133" y1="158" x2="129" y2="150" stroke="#F4A460" stroke-width="4.5" stroke-linecap="round" class="wave-anim"/>
+      <line x1="137" y1="156" x2="135" y2="147" stroke="#F4A460" stroke-width="4.5" stroke-linecap="round"/>
+      <line x1="141" y1="155" x2="141" y2="146" stroke="#F4A460" stroke-width="4.5" stroke-linecap="round"/>
+      <line x1="145" y1="156" x2="147" y2="148" stroke="#F4A460" stroke-width="4.5" stroke-linecap="round"/>
+      <!-- Blazer lapels -->
+      <path d="M68 125 L85 144 L102 125Z" fill="#667eea"/>
+      <circle cx="85" cy="155" r="3" fill="#667eea"/>
+      <rect x="76" y="107" width="18" height="20" rx="5" fill="#F4A460"/>
+      <circle cx="85" cy="94" r="30" fill="#F4A460"/>
+      <ellipse cx="85" cy="68" rx="30" ry="16" fill="#2C1B0E"/>
+      <path d="M55 80 Q52 100 55 120 L62 117 Q59 100 60 83Z" fill="#2C1B0E"/>
+      <path d="M115 80 Q118 100 115 120 L108 117 Q111 100 110 83Z" fill="#2C1B0E"/>
+      <circle cx="107" cy="67" r="13" fill="#2C1B0E"/>
+      <rect x="100" y="62" width="12" height="7" rx="3" fill="#FF6B6B"/>
+      <ellipse cx="73" cy="95" rx="6.5" ry="7.5" fill="white"/>
+      <ellipse cx="97" cy="95" rx="6.5" ry="7.5" fill="white"/>
+      <circle cx="75" cy="96" r="3.8" fill="#2C1B0E"/>
+      <circle cx="99" cy="96" r="3.8" fill="#2C1B0E"/>
+      <circle cx="76" cy="94" r="1.3" fill="white"/>
+      <circle cx="100" cy="94" r="1.3" fill="white"/>
+      <ellipse cx="63" cy="102" rx="7" ry="4.5" fill="#FFB3B3" opacity=".5"/>
+      <ellipse cx="107" cy="102" rx="7" ry="4.5" fill="#FFB3B3" opacity=".5"/>
+      <path d="M73 108 Q85 119 97 108" stroke="#C0392B" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+      <text x="20" y="40" font-size="14">⭐</text>
+      <text x="128" y="35" font-size="13">💫</text>
+      <text x="8" y="90" font-size="11">✨</text>
+      <text x="140" y="100" font-size="12">🌸</text>
+    </svg>
+  </div>
+
+  <div class="footer-name">Shaily Kamble</div>
+  <div class="footer-sub">Business Analyst · Project Coordinator · Data & Systems Analyst<br/>Open to Full-Time Opportunities in the US 🇺🇸 · Cleveland, OH</div>
+
+  <div class="contact-links">
+    <a href="mailto:shailykamble@gmail.com" class="contact-link">✉️ shailykamble@gmail.com</a>
+    <a href="https://linkedin.com/in/shailykamble" class="contact-link" target="_blank">💼 linkedin.com/in/shailykamble</a>
+    <a href="tel:+12162352591" class="contact-link">📞 (216) 235-2591</a>
+  </div>
+
+  <div style="margin-top:40px;opacity:.28;font-size:.78rem;">
+    Made with ❤️ · Nashik 🌺 → Pune 🛵 → Cleveland ❄️ → Future 🌟
+  </div>
+</footer>
+
+<script>
+// Stars
+const starsEl = document.getElementById('stars');
+for(let i=0;i<90;i++){
+  const s=document.createElement('div');
+  s.className='star';
+  const sz=Math.random()*4+1;
+  s.style.cssText=`width:${sz}px;height:${sz}px;left:${Math.random()*100}%;top:${Math.random()*100}%;animation-delay:${Math.random()*3}s;animation-duration:${1.4+Math.random()*2}s;`;
+  starsEl.appendChild(s);
+}
+// Scroll fade
+const obs=new IntersectionObserver(entries=>{
+  entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add('visible');});
+},{threshold:.12});
+document.querySelectorAll('.fade-in').forEach(el=>obs.observe(el));
+</script>
+</body>
+</html>
